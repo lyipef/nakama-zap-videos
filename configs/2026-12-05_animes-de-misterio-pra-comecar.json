@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m0512/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-05_animes-de-misterio-pra-comecar_zaptaku.mp4",
+ "hook_pill": "NUNCA VIU ANIME DE MISTÉRIO?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE MISTÉRIO",
+   "YEL",
+   140
+  ],
+  [
+   "PRA",
+   "CREAM",
+   150
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO TEM O MELHOR FINAL",
+ "promise_pill": "O ÚLTIMO TEM O MELHOR FINAL",
+ "last_pill": "O MELHOR FINAL",
+ "rating_label": "NÍVEL DE MISTÉRIO",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "DETECTIVE CONAN",
+   "badge": "CLÁSSICO",
+   "premise": "Um detetive genial preso no corpo de uma criança.",
+   "why": "Caso fechado por episódio: dá pra ver em qualquer ordem.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "HYOUKA",
+   "badge": "COTIDIANO",
+   "premise": "Um estudante preguiçoso resolve mistérios do clube escolar.",
+   "why": "Prova que mistério não precisa de crime pra prender.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "GOSICK",
+   "badge": "ÉPOCA",
+   "premise": "Uma garota gênio resolve casos numa academia europeia.",
+   "why": "Dupla carismática e clima de livro antigo.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "BUNGO STRAY DOGS",
+   "badge": "PODERES",
+   "premise": "Uma agência de detetives em que cada um tem um dom.",
+   "why": "Mistura investigação com ação e humor.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "MORIARTY THE PATRIOT",
+   "badge": "SHERLOCK",
+   "premise": "A história do Sherlock vista pelo lado do Moriarty.",
+   "why": "Você torce pro vilão e entende o porquê.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "SUMMER TIME RENDERING",
+   "badge": "LOOP NO TEMPO",
+   "premise": "Um jovem volta pra ilha natal e entra num loop estranho.",
+   "why": "Cada volta no tempo revela uma peça nova.",
+   "rating": 5,
+   "col": "YEL"
+  },
+  {
+   "title": "ODD TAXI",
+   "badge": "CULT",
+   "premise": "Um taxista morsa ouve conversas demais dos passageiros.",
+   "why": "Parece simples, mas tudo se encaixa no final.",
+   "rating": 5,
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "QUEM",
+  "É O CULPADO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual mistério ficou de fora?",
+ "style": "forja"
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m0712/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-07_animes-de-comida-pra-ver-com-fome_zaptaku.mp4",
+ "hook_pill": "NÃO ASSISTA COM FOME",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE COMIDA",
+   "YEL",
+   150
+  ],
+  [
+   "PRA VER",
+   "CREAM",
+   150
+  ],
+  [
+   "COM FOME",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS EXAGERADO",
+ "promise_pill": "O ÚLTIMO É O MAIS EXAGERADO",
+ "last_pill": "O MAIS EXAGERADO",
+ "rating_label": "NÍVEL DE FOME",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "SWEETNESS & LIGHTNING",
+   "badge": "FAMÍLIA",
+   "premise": "Um pai aprende a cozinhar pra filha pequena.",
+   "why": "Comida simples que aquece o coração.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "RESTAURANT TO ANOTHER WORLD",
+   "badge": "FANTASIA",
+   "premise": "Um restaurante abre portas pra um mundo de fantasia.",
+   "why": "Elfos e dragões provando comida comum.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "SILVER SPOON",
+   "badge": "FAZENDA",
+   "premise": "Um garoto da cidade vai estudar numa escola agrícola.",
+   "why": "Mostra de onde vem a comida, com muito humor.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "CAMPFIRE COOKING",
+   "badge": "ISEKAI",
+   "premise": "Um cara sem poder de luta vence cozinhando.",
+   "why": "Isekai em que o tempero é a arma principal.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "YAKITATE!! JAPAN",
+   "badge": "PADARIA",
+   "premise": "Um garoto quer criar o pão perfeito do Japão.",
+   "why": "Disputas de pão com reações absurdas.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "WAKAKOZAKE",
+   "badge": "CURTINHO",
+   "premise": "Uma moça celebra o fim do dia com um bom prato.",
+   "why": "Episódios de 2 minutos: quebra de padrão da lista.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "FOOD WARS",
+   "badge": "BATALHA",
+   "premise": "Um cozinheiro entra numa escola de culinária de elite.",
+   "why": "Duelos de cozinha com reações exageradas.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL",
+  "DÁ FOME?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O QUE VOCÊ COMERIA",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO COMILÃO",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual anime de comida ficou de fora?",
+ "style": "hud"
+}
