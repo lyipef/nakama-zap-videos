@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "grid",
+ "wav": "/home/claude/reel/music/2026-12-09_coisas-que-todo-otaku-faz-nas-ferias/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-09_coisas-que-todo-otaku-faz-nas-ferias_zaptaku.mp4",
+ "hook_pill": "SUAS FÉRIAS VÃO SER ASSIM",
+ "hook_lines": [
+  [
+   "7 COISAS",
+   "CREAM",
+   150
+  ],
+  [
+   "QUE OTAKU",
+   "YEL",
+   140
+  ],
+  [
+   "FAZ NAS",
+   "CREAM",
+   140
+  ],
+  [
+   "FÉRIAS",
+   "YEL",
+   170
+  ]
+ ],
+ "hook_box": "A ÚLTIMA É A PIOR",
+ "promise_pill": "A ÚLTIMA É A PIOR",
+ "last_pill": "A PIOR DE TODAS",
+ "rating_label": "NÍVEL DE VÍCIO",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "LISTA IMPOSSÍVEL",
+   "badge": "PLANO",
+   "premise": "Monta uma lista com 30 animes pra um mês.",
+   "why": "No fim das férias, terminou três. Talvez.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "SÓ MAIS UM EP",
+   "badge": "MADRUGADA",
+   "premise": "Era pra dormir meia-noite. O sol já nasceu.",
+   "why": "O gancho do final do episódio sempre vence.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "COMER NA FRENTE DA TELA",
+   "badge": "LANCHE",
+   "premise": "Escolhe o episódio antes de a comida esfriar.",
+   "why": "Demora mais pra escolher do que pra comer.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "REVER EM VEZ DE COMEÇAR",
+   "badge": "CONFORTO",
+   "premise": "Tem lista nova, mas volta pro favorito.",
+   "why": "Rever é seguro: você sabe que vai gostar.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "VIRAR ESPECIALISTA",
+   "badge": "TEORIA",
+   "premise": "Termina o anime e passa horas lendo teoria.",
+   "why": "O perigo é tropeçar num spoiler no caminho.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "CONVERTER A FAMÍLIA",
+   "badge": "MISSÃO",
+   "premise": "Jura que esse anime até sua mãe vai amar.",
+   "why": "Opinião: comece por um curto, nunca por um de 500.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "PERDER O DIA DA SEMANA",
+   "badge": "MODO FINAL",
+   "premise": "Já não sabe se hoje é terça ou sábado.",
+   "why": "O calendário agora é contado em temporadas.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUANTAS",
+  "VOCÊ FAZ?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA DE 0 A 7",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO VICIADO",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Teste do @zaptaku. 7 de 7 é caso sério",
+ "style": "hud"
+}

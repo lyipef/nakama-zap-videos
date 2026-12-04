@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/2026-12-08_estreias-de-janeiro-2027/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-08_estreias-de-janeiro-2027_zaptaku.mp4",
+ "hook_pill": "ANOTA AÍ, OTAKU",
+ "hook_lines": [
+  [
+   "7 ESTREIAS",
+   "CREAM",
+   140
+  ],
+  [
+   "DE ANIME",
+   "YEL",
+   140
+  ],
+  [
+   "EM JANEIRO",
+   "CREAM",
+   130
+  ],
+  [
+   "2027",
+   "YEL",
+   170
+  ]
+ ],
+ "hook_box": "A MINHA APOSTA VEM NO FIM",
+ "promise_pill": "A MINHA APOSTA VEM NO FIM",
+ "last_pill": "MINHA APOSTA",
+ "rating_label": "NÍVEL DE HYPE",
+ "rating_color": "ORA",
+ "items": [
+  {
+   "title": "MARRIAGETOXIN",
+   "badge": "05/01",
+   "premise": "Um herdeiro de envenenadores precisa arrumar uma esposa.",
+   "why": "2ª temporada: ação e comédia romântica juntas.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "HISTORIE",
+   "badge": "08/01",
+   "premise": "A trajetória de um jovem na Macedônia antiga.",
+   "why": "Estreia pra quem gosta de história e estratégia.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "MASHLE",
+   "badge": "09/01",
+   "premise": "Num mundo de magia, ele resolve tudo no músculo.",
+   "why": "3ª temporada: comédia que não exige pensar.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "ONE-PUNCH MAN",
+   "badge": "09/01",
+   "premise": "O herói que vence com um soco volta à guerra.",
+   "why": "É a parte 2 da 3ª temporada, não pule a parte 1.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "SPICE AND WOLF",
+   "badge": "13/01",
+   "premise": "Um mercador viaja com uma deusa-loba.",
+   "why": "2ª temporada do remake: conversa afiada e charme.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "SEKIRO: NO DEFEAT",
+   "badge": "JANEIRO",
+   "premise": "Um shinobi luta pra resgatar seu jovem senhor.",
+   "why": "Anime do jogo. O dia exato ainda não confirmei.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "SAKAMOTO DAYS",
+   "badge": "18/01",
+   "premise": "Um ex-assassino lendário virou dono de loja.",
+   "why": "2ª temporada: luta criativa e muito humor.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL VOCÊ",
+  "VAI VER?"
+ ],
+ "cta_boxes": [
+  [
+   "SALVA ESSE CALENDÁRIO",
+   "CREAM"
+  ],
+  [
+   "COMENTA SUA APOSTA",
+   "ORA"
+  ],
+  [
+   "SEGUE O @ZAPTAKU",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Datas de estreia no Japão, sujeitas a mudança",
+ "style": "forja"
+}
