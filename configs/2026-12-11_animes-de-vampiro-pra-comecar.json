@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "grid",
+ "wav": "/home/claude/reel/music/m1211/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-11_animes-de-vampiro-pra-comecar_zaptaku.mp4",
+ "hook_pill": "NUNCA VIU ANIME DE VAMPIRO?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE VAMPIRO",
+   "YEL",
+   140
+  ],
+  [
+   "PRA",
+   "CREAM",
+   150
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS SOMBRIO",
+ "promise_pill": "O ÚLTIMO É O MAIS SOMBRIO",
+ "last_pill": "O MAIS SOMBRIO",
+ "rating_label": "NÍVEL DE SANGUE",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "THE VAMPIRE DIES IN NO TIME",
+   "badge": "COMÉDIA",
+   "premise": "Um vampiro fraquinho que morre por qualquer susto.",
+   "why": "Rir primeiro é a porta de entrada mais leve do gênero.",
+   "rating": 1,
+   "col": "BLUE"
+  },
+  {
+   "title": "VAMPIRE KNIGHT",
+   "badge": "ROMANCE",
+   "premise": "Uma academia noturna onde metade dos alunos é vampira.",
+   "why": "Clima dramático e triângulo que prende em maratona.",
+   "rating": 2,
+   "col": "GREEN"
+  },
+  {
+   "title": "THE CASE STUDY OF VANITAS",
+   "badge": "ÉPOCA",
+   "premise": "Paris antiga, um caçador e um livro amaldiçoado.",
+   "why": "Visual lindo e mistério que se desenrola aos poucos.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "OWARI NO SERAPH",
+   "badge": "AÇÃO",
+   "premise": "Humanos contra vampiros num mundo devastado.",
+   "why": "Ritmo de shonen com sangue e reviravoltas.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "BLOOD+",
+   "badge": "DRAMA",
+   "premise": "Uma garota com memórias perdidas e uma espada.",
+   "why": "Mais emoção do que você espera de caça a vampiro.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "SHIKI",
+   "badge": "TERROR",
+   "premise": "Uma vila isolada onde as mortes não param.",
+   "why": "Terror lento, sem pressa e muito incômodo.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "HELLSING ULTIMATE",
+   "badge": "CLÁSSICO",
+   "premise": "Um vampiro poderoso a serviço de uma organização secreta.",
+   "why": "O vilão carismático que você vai torcer pra vencer.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUEM MORDEU",
+  "PRIMEIRO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual vampiro ficou de fora?",
+ "style": "hud"
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1213/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-13_animes-de-viagem-no-tempo-pra-comecar_zaptaku.mp4",
+ "hook_pill": "NUNCA VIU ANIME DE VIAGEM NO TEMPO?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE VIAGEM",
+   "YEL",
+   140
+  ],
+  [
+   "NO TEMPO",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA COMEÇAR",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS GENIAL",
+ "promise_pill": "O ÚLTIMO É O MAIS GENIAL",
+ "last_pill": "O MAIS GENIAL",
+ "rating_label": "NÍVEL DE CABEÇA EXPLODINDO",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "INUYASHA",
+   "badge": "CLÁSSICO",
+   "premise": "Uma estudante cai num poço e vai parar no Japão antigo.",
+   "why": "A viagem que começou muita gente no anime.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "ORANGE",
+   "badge": "ROMANCE",
+   "premise": "Cartas do futuro tentam salvar alguém do passado.",
+   "why": "Dói e aquece o coração ao mesmo tempo.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "THE GIRL WHO LEAPT THROUGH TIME",
+   "badge": "FILME",
+   "premise": "Uma garota descobre que pode pular no tempo.",
+   "why": "Curto e perfeito pra ver numa tarde.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "TOKYO REVENGERS",
+   "badge": "AÇÃO",
+   "premise": "Um adulto volta 12 anos pra salvar a ex.",
+   "why": "Gangues, drama e vontade de ver mais um episódio.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "ERASED",
+   "badge": "SUSPENSE",
+   "premise": "Um homem volta pra infância pra evitar um crime.",
+   "why": "Mistério que prende da primeira à última cena.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "RE:ZERO",
+   "badge": "LOOP",
+   "premise": "Cada morte reinicia tudo, mas ele lembra de tudo.",
+   "why": "Sofrimento que vira força, episódio a episódio.",
+   "rating": 5,
+   "col": "ORA"
+  },
+  {
+   "title": "STEINS;GATE",
+   "badge": "FICÇÃO",
+   "premise": "Mensagens pro passado mudam tudo no presente.",
+   "why": "Começa lento, mas o final amarra tudo com perfeição.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL VOCÊ",
+  "VOLTARIA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual viagem no tempo ficou de fora?",
+ "style": "hud"
+}

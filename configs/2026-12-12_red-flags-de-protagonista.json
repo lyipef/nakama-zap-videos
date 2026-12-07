@@ -1,0 +1,99 @@
+{
+ "kind": "flag",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1212/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-12_red-flags-de-protagonista_zaptaku.mp4",
+ "hook_pill": "TODO ANIME TEM UM",
+ "hook_lines": [
+  [
+   "7 RED FLAGS",
+   "CREAM",
+   150
+  ],
+  [
+   "DE PROTAGONISTA",
+   "CREAM",
+   110
+  ],
+  [
+   "DE ANIME",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "A #7 É A MAIS COMUM",
+ "promise_pill": "A #7 É A MAIS COMUM",
+ "last_pill": "A MAIS COMUM",
+ "rating_label": "NÍVEL DE RED FLAG",
+ "items": [
+  {
+   "flag": "GRITA O NOME DO GOLPE TODA VEZ",
+   "why": "Gasta um episódio inteiro só pra atacar.",
+   "green": "Ataca logo e economiza fôlego.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "flag": "NUNCA ESCUTA OS AMIGOS",
+   "why": "Todo mundo avisa e ele vai mesmo assim.",
+   "green": "Ouve o plano antes de agir.",
+   "rating": 2,
+   "col": "GREEN"
+  },
+  {
+   "flag": "PERDE E GANHA SÓ POR AMIZADE",
+   "why": "Poder da amizade resolve o que o roteiro não explicou.",
+   "green": "Treina de verdade e evolui com critério.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "flag": "SEMPRE TEM UM PODER ESCONDIDO",
+   "why": "Aparece na hora H e esvazia a tensão.",
+   "green": "Mostra o limite desde o começo.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "flag": "PERDOA O VILÃO NA HORA",
+   "why": "Depois de mil maldades, vira amigo em 5 minutos.",
+   "green": "Perdão que dá trabalho e faz sentido.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "flag": "FICA TREINANDO E NUNCA ENFRENTA O VILÃO",
+   "why": "Arco de treino que só adia a luta.",
+   "green": "Treina e luta no mesmo arco.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "flag": "NÃO PERCEBE O ÓBVIO",
+   "why": "Todo mundo vê, só ele não entende.",
+   "green": "Percebe e age, mesmo errando.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL DESSAS",
+  "É O SEU FAVORITO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O NÚMERO",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO RED FLAG",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de red flag = opinião do @zaptaku",
+ "style": "forja"
+}
