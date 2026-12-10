@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "grid",
+ "wav": "/home/claude/reel/music/m1215/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-15_animes-de-fim-do-mundo-pra-comecar_zaptaku.mp4",
+ "hook_pill": "NUNCA VIU ANIME DE FIM DO MUNDO?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE FIM",
+   "YEL",
+   150
+  ],
+  [
+   "DO MUNDO",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA COMEÇAR",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO MUDA TUDO",
+ "promise_pill": "O ÚLTIMO MUDA TUDO",
+ "last_pill": "O MAIS ÉPICO",
+ "rating_label": "NÍVEL DE APOCALIPSE",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "GIRLS' LAST TOUR",
+   "badge": "CALMO",
+   "premise": "Duas garotas viajam por uma cidade em ruínas.",
+   "why": "O fim do mundo mais aconchegante que existe.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "DR. STONE",
+   "badge": "CIÊNCIA",
+   "premise": "A humanidade vira pedra e um gênio reconstrói tudo.",
+   "why": "Ciência vira aventura e você aprende no caminho.",
+   "rating": 2,
+   "col": "GREEN"
+  },
+  {
+   "title": "ZOM 100",
+   "badge": "COMÉDIA",
+   "premise": "Depois de largar o emprego, ele vê graça no apocalipse zumbi.",
+   "why": "Um zumbi que dá vontade de viver mais.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "KABANERI OF THE IRON FORTRESS",
+   "badge": "AÇÃO",
+   "premise": "Trens a vapor cruzam um mundo cheio de criaturas.",
+   "why": "Visual absurdo e luta com pressa de acabar.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "PARASYTE",
+   "badge": "TERROR",
+   "premise": "Parasitas assumem humanos, mas um deles fica na mão de um jovem.",
+   "why": "Terror que vira reflexão sobre ser humano.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "NEON GENESIS EVANGELION",
+   "badge": "CLÁSSICO",
+   "premise": "Adolescentes pilotam robôs num mundo marcado por uma catástrofe.",
+   "why": "Todo mundo cita, mas poucos terminam.",
+   "rating": 5,
+   "col": "YEL"
+  },
+  {
+   "title": "ATTACK ON TITAN",
+   "badge": "ÉPICO",
+   "premise": "A humanidade vive atrás de muralhas e de gigantes.",
+   "why": "Cada episódio muda o que você pensava.",
+   "rating": 5,
+   "col": "BLUE"
+  }
+ ],
+ "cta_title": [
+  "QUAL FIM DO MUNDO",
+  "VOCÊ ENCARA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual ficou de fora?",
+ "style": "hud"
+}

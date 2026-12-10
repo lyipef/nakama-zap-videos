@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1214/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-14_a-ou-b-escolha-seu-poder_zaptaku.mp4",
+ "hook_pill": "ESCOLHA SEU PODER",
+ "hook_lines": [
+  [
+   "A OU B?",
+   "YEL",
+   170
+  ],
+  [
+   "7 PODERES",
+   "CREAM",
+   130
+  ],
+  [
+   "DE ANIME",
+   "CREAM",
+   140
+  ],
+  [
+   "QUAL FICA?",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO DIVIDE TODO MUNDO",
+ "promise_pill": "O ÚLTIMO DIVIDE TODO MUNDO",
+ "last_pill": "O MAIS POLÊMICO",
+ "items": [
+  {
+   "a": "SHARINGAN",
+   "b": "BYAKUGAN",
+   "vote": "A",
+   "why": "Copiar o golpe do rival vale mais que ver tudo.",
+   "col": "PINK"
+  },
+  {
+   "a": "BANKAI",
+   "b": "SUPER SAIYAJIN",
+   "vote": "B",
+   "why": "A transformação que arrepia até quem não vê DBZ.",
+   "col": "BLUE"
+  },
+  {
+   "a": "DEATH NOTE",
+   "b": "GEASS",
+   "vote": "B",
+   "why": "Mandar em qualquer um com um olhar é poder demais.",
+   "col": "GREEN"
+  },
+  {
+   "a": "VELOCIDADE DO RAIO",
+   "b": "FORÇA BRUTA",
+   "vote": "A",
+   "why": "Quem é rápido escolhe a luta e foge dela.",
+   "col": "YEL"
+  },
+  {
+   "a": "PODER DE COPIAR",
+   "b": "PODER DE VOAR",
+   "vote": "A",
+   "why": "Copiar qualquer poder resolve qualquer luta.",
+   "col": "PINK"
+  },
+  {
+   "a": "TREINAR 10 ANOS",
+   "b": "DESPERTAR NA HORA H",
+   "vote": "A",
+   "why": "Treino de verdade vale mais que sorte do roteiro.",
+   "col": "GREEN"
+  },
+  {
+   "a": "SER O MAIS FORTE E SOZINHO",
+   "b": "SER FRACO COM OS AMIGOS",
+   "vote": "B",
+   "why": "Amigo que fica do lado vale mais que qualquer poder.",
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "E VOCÊ:",
+  "A OU B?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 VOTOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VAI DISCORDAR",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku",
+ "style": "forja"
+}

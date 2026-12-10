@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1216/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-16_animes-pra-quem-curtiu-my-hero-academia_zaptaku.mp4",
+ "hook_pill": "CURTIU MY HERO ACADEMIA?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "MY HERO",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS FORTE",
+ "promise_pill": "O ÚLTIMO É O MAIS FORTE",
+ "last_pill": "O MAIS FORTE",
+ "rating_label": "NÍVEL DE HERÓI",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "TIGER & BUNNY",
+   "badge": "HERÓIS",
+   "premise": "Heróis com patrocinador e transmissão ao vivo.",
+   "why": "Super-herói com um toque de reality show.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "FIRE FORCE",
+   "badge": "AÇÃO",
+   "premise": "Bombeiros com poderes enfrentam gente que pega fogo.",
+   "why": "Visual forte e um mistério que cresce.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "BLUE EXORCIST",
+   "badge": "SOBRENATURAL",
+   "premise": "Um garoto herda o poder do demônio e treina como exorcista.",
+   "why": "Aprender a lidar com o poder que você não escolheu.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "SOUL EATER",
+   "badge": "ESTILO",
+   "premise": "Uma escola treina parceiros para virar armas contra o mal.",
+   "why": "Estilo visual único e dupla que se completa.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "FAIRY TAIL",
+   "badge": "AVENTURA",
+   "premise": "Uma guilda de magos vive missões e confusão juntos.",
+   "why": "Amizade e magia sem pressa de acabar.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "MOB PSYCHO 100",
+   "badge": "POR DENTRO",
+   "premise": "Um garoto com poder gigante tenta ter uma vida comum.",
+   "why": "Poder gigante com coração gigante.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "ONE PUNCH MAN",
+   "badge": "PARÓDIA",
+   "premise": "Um herói forte demais busca algo que o desafie.",
+   "why": "Zoa os heróis e ainda tem luta de cair o queixo.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "CURTIU",
+  "MY HERO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA SEU PARCEIRO DE MARATONA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual ficou de fora?",
+ "style": "forja"
+}
