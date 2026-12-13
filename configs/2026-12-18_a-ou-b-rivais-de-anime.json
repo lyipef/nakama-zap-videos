@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1218/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-18_a-ou-b-rivais-de-anime_zaptaku.mp4",
+ "hook_pill": "RIVAIS DE ANIME",
+ "hook_lines": [
+  [
+   "A OU B?",
+   "YEL",
+   170
+  ],
+  [
+   "7 RIVAIS",
+   "CREAM",
+   140
+  ],
+  [
+   "DE ANIME",
+   "CREAM",
+   140
+  ],
+  [
+   "QUEM GANHA?",
+   "YEL",
+   120
+  ]
+ ],
+ "hook_box": "O ÚLTIMO PEGA FOGO",
+ "promise_pill": "O ÚLTIMO PEGA FOGO",
+ "last_pill": "O MAIS POLÊMICO",
+ "items": [
+  {
+   "a": "NARUTO",
+   "b": "SASUKE",
+   "vote": "A",
+   "why": "Quem nunca desiste ganha até o rival.",
+   "col": "PINK"
+  },
+  {
+   "a": "LIGHT",
+   "b": "L",
+   "vote": "B",
+   "why": "Um detetive de doce na mão quase vence um deus.",
+   "col": "BLUE"
+  },
+  {
+   "a": "ZORO",
+   "b": "SANJI",
+   "vote": "A",
+   "why": "Briga o tempo todo e um cobre as costas do outro.",
+   "col": "GREEN"
+  },
+  {
+   "a": "GOKU",
+   "b": "VEGETA",
+   "vote": "B",
+   "why": "Orgulho que treina pra alcançar rende o melhor arco.",
+   "col": "YEL"
+  },
+  {
+   "a": "TANJIRO",
+   "b": "INOSUKE",
+   "vote": "A",
+   "why": "Gentileza e fôlego contra pura selvageria.",
+   "col": "PINK"
+  },
+  {
+   "a": "ALL MIGHT",
+   "b": "ENDEAVOR",
+   "vote": "A",
+   "why": "Herói que sorri vale mais que herói que impõe.",
+   "col": "ORA"
+  },
+  {
+   "a": "HERÓI QUE VIRA VILÃO",
+   "b": "VILÃO QUE VIRA HERÓI",
+   "vote": "B",
+   "why": "Redenção sempre emociona mais que queda.",
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "E VOCÊ:",
+  "A OU B?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 VOTOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VAI DISCORDAR",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku",
+ "style": "forja"
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1217/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-17_animes-pra-quem-curtiu-spy-x-family_zaptaku.mp4",
+ "hook_pill": "CURTIU SPY X FAMILY?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "SPY X FAMILY",
+   "YEL",
+   110
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS FOFO",
+ "promise_pill": "O ÚLTIMO É O MAIS FOFO",
+ "last_pill": "O MAIS FOFO",
+ "rating_label": "NÍVEL DE FOFURA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "KONOSUBA",
+   "badge": "COMÉDIA",
+   "premise": "Um grupo de aventureiros desastrados em outro mundo.",
+   "why": "Piada atrás de piada e personagens impossíveis.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "OURAN HOST CLUB",
+   "badge": "COMÉDIA",
+   "premise": "Uma estudante se infiltra num clube de rapazes ricos.",
+   "why": "Zoa os clichês e ainda tem coração.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "KAGUYA-SAMA",
+   "badge": "ROMANCE",
+   "premise": "Dois gênios não aceitam confessar o que sentem.",
+   "why": "Guerra de egos que vira comédia afiada.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "GOKUSHUFUDOU",
+   "badge": "COMÉDIA",
+   "premise": "Um ex-yakuza vira dono de casa em tempo integral.",
+   "why": "Cara durão fazendo tarefa doméstica com seriedade total.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "TONIKAWA",
+   "badge": "ROMANCE",
+   "premise": "Um casal recém-casado e a rotina mais doce possível.",
+   "why": "Fofura leve pra assistir sem pressa.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "HORIMIYA",
+   "badge": "ROMANCE",
+   "premise": "Dois colegas escondem quem são fora da escola.",
+   "why": "Namoro bonito sem drama forçado.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "MAID DRAGON",
+   "badge": "FAMÍLIA",
+   "premise": "Uma dragoa passa a morar com uma funcionária de escritório.",
+   "why": "Família escolhida como em Spy x Family.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "CURTIU",
+  "SPY X FAMILY?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA SEU PARCEIRO DE MARATONA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual ficou de fora?",
+ "style": "hud"
+}

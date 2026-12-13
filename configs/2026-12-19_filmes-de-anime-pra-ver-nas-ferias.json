@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1219/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-19_filmes-de-anime-pra-ver-nas-ferias_zaptaku.mp4",
+ "hook_pill": "FÉRIAS CHEGANDO?",
+ "hook_lines": [
+  [
+   "7 FILMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE ANIME",
+   "YEL",
+   150
+  ],
+  [
+   "PRA VER",
+   "CREAM",
+   150
+  ],
+  [
+   "NAS FÉRIAS",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É UM CLÁSSICO",
+ "promise_pill": "O ÚLTIMO É UM CLÁSSICO",
+ "last_pill": "O CLÁSSICO",
+ "rating_label": "NÍVEL DE EMOÇÃO",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "TENKI NO KO",
+   "badge": "ROMANCE",
+   "premise": "Um garoto foge de casa e conhece uma menina que controla o clima.",
+   "why": "Visual de chuva lindo e história leve.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "WOLF CHILDREN",
+   "badge": "FAMÍLIA",
+   "premise": "Uma mãe cria dois filhos que são meio lobo.",
+   "why": "Crescer e deixar os filhos escolherem o caminho.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "O CASTELO ANIMADO",
+   "badge": "FANTASIA",
+   "premise": "Uma jovem enfeitiçada encontra um mago e seu castelo andante.",
+   "why": "Fantasia gentil e cheia de detalhes.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "TÚMULO DOS VAGALUMES",
+   "badge": "DRAMA",
+   "premise": "Dois irmãos tentam sobreviver no fim de uma guerra.",
+   "why": "Prepare o lenço, é pesado e inesquecível.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "A VOZ DO SILÊNCIO",
+   "badge": "DRAMA",
+   "premise": "Um garoto tenta se redimir com uma colega surda.",
+   "why": "Fala de culpa e perdão sem pesar demais.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "YOUR NAME",
+   "badge": "ROMANCE",
+   "premise": "Dois jovens trocam de corpo sem se conhecer.",
+   "why": "Mistério e emoção que você vai rever.",
+   "rating": 5,
+   "col": "BLUE"
+  },
+  {
+   "title": "A VIAGEM DE CHIHIRO",
+   "badge": "FANTASIA",
+   "premise": "Uma menina entra num mundo de espíritos pra salvar os pais.",
+   "why": "Nota máxima: serve pra criança e pra adulto.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL FILME",
+  "VOCÊ VÊ?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Qual filme ficou de fora?",
+ "style": "hud"
+}
