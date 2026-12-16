@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1222/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-22_a-ou-b-ceia-de-natal-otaku_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "NATAL CHEGANDO",
+ "hook_lines": [
+  [
+   "A OU B?",
+   "YEL",
+   170
+  ],
+  [
+   "SUA CEIA",
+   "CREAM",
+   140
+  ],
+  [
+   "COM GENTE",
+   "CREAM",
+   130
+  ],
+  [
+   "DE ANIME",
+   "YEL",
+   140
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É IMPOSSÍVEL",
+ "promise_pill": "O ÚLTIMO É IMPOSSÍVEL",
+ "last_pill": "O MAIS DIFÍCIL",
+ "items": [
+  {
+   "a": "SANJI",
+   "b": "SOMA",
+   "vote": "A",
+   "why": "Ele não deixa ninguém sair da mesa com fome.",
+   "col": "BLUE"
+  },
+  {
+   "a": "LUFFY",
+   "b": "SASHA",
+   "vote": "B",
+   "why": "Os dois zeram a ceia, mas ela divide a batata.",
+   "col": "ORA"
+  },
+  {
+   "a": "GOJO",
+   "b": "ALL MIGHT",
+   "vote": "B",
+   "why": "Discurso de fim de ano com ele faz até tio chorar.",
+   "col": "YEL"
+  },
+  {
+   "a": "ANYA",
+   "b": "NEZUKO",
+   "vote": "A",
+   "why": "Ela lê a mente e entrega o amigo secreto de todos.",
+   "col": "PINK"
+  },
+  {
+   "a": "L",
+   "b": "GINTOKI",
+   "vote": "B",
+   "why": "Os dois acabam com o doce, só um faz a mesa rir.",
+   "col": "GREEN"
+  },
+  {
+   "a": "LEVI",
+   "b": "SAITAMA",
+   "vote": "A",
+   "why": "Alguém tem que garantir a louça impecável.",
+   "col": "BLUE"
+  },
+  {
+   "a": "FRIEREN",
+   "b": "IRUKA",
+   "vote": "B",
+   "why": "Ela ia chegar no Natal de daqui a 50 anos.",
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "E NA SUA",
+  "CEIA: A OU B?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 CONVIDADOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM CEIA COM VOCÊ",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku"
+}

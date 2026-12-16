@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1220/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-20_animes-de-mafia-pra-comecar_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "GOSTA DE GÂNGSTER?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE MÁFIA",
+   "YEL",
+   150
+  ],
+  [
+   "PRA",
+   "CREAM",
+   140
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É VINGANÇA PURA",
+ "promise_pill": "O ÚLTIMO É VINGANÇA PURA",
+ "last_pill": "SEM VOLTA",
+ "rating_label": "NÍVEL DE PERIGO",
+ "rating_color": "RED",
+ "items": [
+  {
+   "title": "GREAT PRETENDER",
+   "badge": "GOLPE",
+   "premise": "Um vigarista pequeno cai numa equipe de golpistas internacionais.",
+   "why": "A porta de entrada: crime com humor e estilo.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "BUNGO STRAY DOGS",
+   "badge": "PODERES",
+   "premise": "Detetives com poderes batem de frente com a Máfia do Porto.",
+   "why": "Pra quem ainda quer luta junto com o crime.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "BACCANO!",
+   "badge": "CAOS",
+   "premise": "Gângsteres, ladrões e imortais se cruzam nos EUA.",
+   "why": "Fora de ordem de propósito, e é essa a graça.",
+   "rating": 3,
+   "col": "YEL"
+  },
+  {
+   "title": "GANGSTA.",
+   "badge": "RUA",
+   "premise": "Dois faz-tudo trabalham entre a máfia e a polícia.",
+   "why": "A amizade dos dois segura uma cidade podre.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "BLACK LAGOON",
+   "badge": "AÇÃO",
+   "premise": "Um assalariado vai parar num barco de mercenários.",
+   "why": "Mostra como gente comum muda no meio do crime.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "BANANA FISH",
+   "badge": "GANGUE",
+   "premise": "Um líder de gangue investiga o mistério que destruiu o irmão.",
+   "why": "Pesado, adulto e difícil de esquecer.",
+   "rating": 5,
+   "col": "BLUE"
+  },
+  {
+   "title": "91 DAYS",
+   "badge": "VINGANÇA",
+   "premise": "Um homem se infiltra na família que acabou com a dele.",
+   "why": "O melhor critério: 12 episódios sem gordura.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL FAMÍLIA",
+  "VOCÊ ENTRA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Lista do @zaptaku. Conteúdo adulto em alguns: confira a classificação."
+}

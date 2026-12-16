@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1221/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-21_coadjuvantes-que-roubam-a-cena_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "NEM É O PRINCIPAL",
+ "hook_lines": [
+  [
+   "7 QUE",
+   "CREAM",
+   150
+  ],
+  [
+   "ROUBAM",
+   "YEL",
+   150
+  ],
+  [
+   "A CENA",
+   "CREAM",
+   150
+  ],
+  [
+   "NO ANIME",
+   "YEL",
+   140
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É COVARDIA",
+ "promise_pill": "O ÚLTIMO É COVARDIA",
+ "last_pill": "O MAIOR LADRÃO",
+ "rating_label": "ROUBO DE CENA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "MATSUDA",
+   "badge": "DEATH NOTE",
+   "premise": "O policial atrapalhado no meio de um monte de gênios.",
+   "why": "É o único que reage como a gente reagiria.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "KING",
+   "badge": "ONE PUNCH MAN",
+   "premise": "O homem mais temido do mundo, morrendo de medo.",
+   "why": "Uma piada só, e ela funciona toda vez.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "INOSUKE",
+   "badge": "DEMON SLAYER",
+   "premise": "Cabeça de javali e zero noção de convívio.",
+   "why": "Transforma qualquer cena tensa em caos.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "BOKUTO",
+   "badge": "HAIKYUU!!",
+   "premise": "O craque que desaba e ressuscita no mesmo set.",
+   "why": "Você torce pro time adversário por causa dele.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "JIRAIYA",
+   "badge": "NARUTO",
+   "premise": "Mestre sem vergonha nenhuma e coração enorme.",
+   "why": "Faz rir por dez episódios e emociona no seguinte.",
+   "rating": 5,
+   "col": "RED"
+  },
+  {
+   "title": "ROY MUSTANG",
+   "badge": "FULLMETAL",
+   "premise": "Um coronel que finge preguiça e planeja tudo.",
+   "why": "Daria uma série inteira só dele.",
+   "rating": 5,
+   "col": "GREEN"
+  },
+  {
+   "title": "NANAMI",
+   "badge": "JUJUTSU",
+   "premise": "Feiticeiro que odeia hora extra.",
+   "why": "Meu critério: melhor adulto do anime moderno.",
+   "rating": 5,
+   "col": "BLUE"
+  }
+ ],
+ "cta_title": [
+  "QUEM ROUBA",
+  "PRA VOCÊ?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O SEU COADJUVANTE",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VAI DISCORDAR",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Opinião do @zaptaku. Quem ficou de fora?"
+}
