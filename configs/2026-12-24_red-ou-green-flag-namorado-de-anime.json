@@ -1,0 +1,104 @@
+{
+ "kind": "flag",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m2412/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-24_red-ou-green-flag-namorado-de-anime_zaptaku.mp4",
+ "hook_pill": "NAMORADO DE ANIME",
+ "hook_lines": [
+  [
+   "7 FLAGS",
+   "CREAM",
+   150
+  ],
+  [
+   "DE NAMORO",
+   "CREAM",
+   130
+  ],
+  [
+   "RED OU",
+   "YEL",
+   150
+  ],
+  [
+   "GREEN?",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É PEGADINHA",
+ "promise_pill": "O ÚLTIMO É PEGADINHA",
+ "last_pill": "A PEGADINHA",
+ "rating_label": "NÍVEL DE RED FLAG",
+ "items": [
+  {
+   "flag": "ZENITSU PEDE CASAMENTO NA 1ª CONVERSA",
+   "why": "Ele se apaixona por qualquer uma que vê.",
+   "green": "Quando é de verdade, ele nunca desiste.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "flag": "LEVI AMA LIMPEZA DEMAIS",
+   "why": "Bagunça na casa vira bronca na hora.",
+   "green": "Casa impecável e você nunca lava a louça.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "flag": "SANJI CAI POR TODA MOÇA",
+   "why": "Vira coração em dois segundos na rua.",
+   "green": "Cozinha o melhor jantar da sua vida.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "flag": "KAKASHI CHEGA ATRASADO",
+   "why": "Sempre com uma desculpa estranha.",
+   "green": "Quando chega, protege você sem drama.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "flag": "SAITAMA ESQUECE TUDO",
+   "why": "Esquece o aniversário por causa da promoção.",
+   "green": "Nunca perde a paciência com você.",
+   "rating": 2,
+   "col": "GREEN"
+  },
+  {
+   "flag": "MIKASA TE SEGUE PRO PERIGO",
+   "why": "Não aceita que você vá sozinho.",
+   "green": "Protege você com a própria vida.",
+   "rating": 3,
+   "col": "RED"
+  },
+  {
+   "flag": "VEGETA TREINA O DIA TODO",
+   "why": "Quase não sobra tempo pro casal.",
+   "green": "Faz tudo pra proteger a família.",
+   "rating": 5,
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "QUEM É O SEU",
+  "RED OU GREEN FLAG?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O NÚMERO",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM É ASSIM",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de red flag = opinião do @zaptaku",
+ "style": "forja"
+}

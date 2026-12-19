@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m2512/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-25_a-ou-b-presente-de-natal-de-anime_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "FELIZ NATAL, OTAKU",
+ "hook_lines": [
+  [
+   "A OU B?",
+   "YEL",
+   170
+  ],
+  [
+   "SEU PRESENTE",
+   "CREAM",
+   130
+  ],
+  [
+   "DE NATAL",
+   "CREAM",
+   140
+  ],
+  [
+   "DE ANIME",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO VAI TE TRAVAR",
+ "promise_pill": "O ÚLTIMO VAI TE TRAVAR",
+ "last_pill": "O QUE TRAVA",
+ "items": [
+  {
+   "a": "ESFERAS DO DRAGÃO",
+   "b": "DEATH NOTE",
+   "vote": "A",
+   "why": "Um desejo sem pagar o preço do caderno.",
+   "col": "BLUE"
+  },
+  {
+   "a": "RAMEN DO ICHIRAKU",
+   "b": "JANTAR DO SANJI",
+   "vote": "B",
+   "why": "Cardápio de restaurante estrelado do mar.",
+   "col": "ORA"
+  },
+  {
+   "a": "ESPADA DO ZORO",
+   "b": "ZANPAKUTO DO ICHIGO",
+   "vote": "A",
+   "why": "Três espadas é mais estiloso que uma só.",
+   "col": "PINK"
+  },
+  {
+   "a": "VASSOURA DA KIKI",
+   "b": "NUVEM VOADORA",
+   "vote": "B",
+   "why": "Dá pra apostar corrida com ela.",
+   "col": "GREEN"
+  },
+  {
+   "a": "PIKACHU",
+   "b": "TOTORO",
+   "vote": "A",
+   "why": "Companheiro de aventura que te defende.",
+   "col": "YEL"
+  },
+  {
+   "a": "NARUTO",
+   "b": "GON",
+   "vote": "A",
+   "why": "O amigo que nunca deixa você desistir.",
+   "col": "RED"
+  },
+  {
+   "a": "ONE PIECE SEM FIM",
+   "b": "GHIBLI NOVO TODO ANO",
+   "vote": "B",
+   "why": "Filme novo por ano é raridade que vale ouro.",
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "E NO SEU",
+  "NATAL: A OU B?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 VOTOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VAI DISCORDAR",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku"
+}

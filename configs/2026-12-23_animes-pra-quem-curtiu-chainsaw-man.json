@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m2312/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-23_animes-pra-quem-curtiu-chainsaw-man_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "SENTIU FALTA DO DENJI?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "CHAINSAW MAN",
+   "YEL",
+   110
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS PESADO",
+ "promise_pill": "O ÚLTIMO É O MAIS PESADO",
+ "last_pill": "O MAIS PESADO",
+ "rating_label": "NÍVEL DE CAOS",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "MOB PSYCHO 100",
+   "badge": "PODERES ABSURDOS",
+   "premise": "Um garoto com poder gigante e muita vontade de ser normal.",
+   "why": "Luta insana com um coração que ninguém esperava.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "BLACK LAGOON",
+   "badge": "AÇÃO SUJA",
+   "premise": "Mercenários em uma cidade sem lei.",
+   "why": "Tiro, humor ácido e zero herói de verdade.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "TOKYO GHOUL",
+   "badge": "MONSTROS DISFARÇADOS",
+   "premise": "Gente comum que convive com criaturas.",
+   "why": "Clima sombrio e dilema moral desde o início.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "PARASYTE",
+   "badge": "HORROR",
+   "premise": "Criaturas que dominam o corpo de humanos.",
+   "why": "Um terror curto e criativo que prende até o fim.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "KAIJU Nº 8",
+   "badge": "MONSTROS GIGANTES",
+   "premise": "Um adulto fracassado ganha um poder monstruoso.",
+   "why": "Ação moderna e protagonista fora do padrão.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "DOROHEDORO",
+   "badge": "CAOS TOTAL",
+   "premise": "Um mundo bizarro cheio de magos e monstros.",
+   "why": "Sujo, estranho e engraçado de um jeito único.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "DEVILMAN CRYBABY",
+   "badge": "DEMÔNIOS",
+   "premise": "Um garoto que vira híbrido de demônio.",
+   "why": "Pesado e emocional. Só pra maiores de idade.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL É O SEU",
+  "DENJI FAVORITO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO DO CAOS",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de caos = opinião do @zaptaku"
+}
