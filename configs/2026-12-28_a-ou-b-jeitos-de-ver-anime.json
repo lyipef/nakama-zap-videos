@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1228/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-28_a-ou-b-jeitos-de-ver-anime_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "SEU JEITO DE VER ANIME",
+ "hook_lines": [
+  [
+   "A OU B?",
+   "YEL",
+   170
+  ],
+  [
+   "SEU JEITO",
+   "CREAM",
+   140
+  ],
+  [
+   "DE VER",
+   "CREAM",
+   150
+  ],
+  [
+   "ANIME",
+   "YEL",
+   170
+  ]
+ ],
+ "hook_box": "O ÚLTIMO VAI TE DIVIDIR",
+ "promise_pill": "O ÚLTIMO VAI TE DIVIDIR",
+ "last_pill": "O QUE DIVIDE",
+ "items": [
+  {
+   "a": "MANGÁ",
+   "b": "ANIME",
+   "vote": "A",
+   "why": "A história chega primeiro e sem enrolação.",
+   "col": "BLUE"
+  },
+  {
+   "a": "MARATONAR",
+   "b": "1 EP POR DIA",
+   "vote": "A",
+   "why": "Parar no cliffhanger é crueldade.",
+   "col": "ORA"
+  },
+  {
+   "a": "PULAR ABERTURA",
+   "b": "VER ABERTURA",
+   "vote": "B",
+   "why": "Boa abertura é metade do anime.",
+   "col": "PINK"
+  },
+  {
+   "a": "PULAR FILLER",
+   "b": "VER FILLER",
+   "vote": "A",
+   "why": "A vida é curta e a lista é longa.",
+   "col": "GREEN"
+  },
+  {
+   "a": "FINAL ABERTO",
+   "b": "FINAL FECHADO",
+   "vote": "B",
+   "why": "Final fechado dá paz pra dormir.",
+   "col": "RED"
+  },
+  {
+   "a": "ANIME CURTO",
+   "b": "ANIME LONGO",
+   "vote": "A",
+   "why": "Curto termina antes de enjoar.",
+   "col": "YEL"
+  },
+  {
+   "a": "VER SOZINHO",
+   "b": "VER COM AMIGOS",
+   "vote": "B",
+   "why": "Reagir junto dobra a graça.",
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "E NO SEU",
+  "JEITO: A OU B?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 VOTOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VÊ DIFERENTE",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku"
+}

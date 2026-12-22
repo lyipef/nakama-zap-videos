@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m1226/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-26_animes-pra-maratonar-na-virada_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "VIROU O ANO, VIROU A MARATONA",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA MARATONAR",
+   "YEL",
+   110
+  ],
+  [
+   "NA VIRADA",
+   "CREAM",
+   130
+  ],
+  [
+   "DO ANO",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "DO MAIS CURTO AO MAIS INFINITO",
+ "promise_pill": "DO MAIS CURTO AO MAIS INFINITO",
+ "last_pill": "O MAIS INFINITO",
+ "rating_label": "NÍVEL DE VÍCIO",
+ "rating_color": "ORA",
+ "items": [
+  {
+   "title": "ANGEL BEATS",
+   "badge": "13 EPISÓDIOS",
+   "premise": "Banda, escola e um mistério pós-vida.",
+   "why": "Cabe numa tarde e te faz chorar.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "DAN DA DAN",
+   "badge": "MALUQUICE",
+   "premise": "Fantasmas e alienígenas na mesma briga.",
+   "why": "Cada episódio supera o anterior.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "KAIJI",
+   "badge": "SUOR FRIO",
+   "premise": "Apostas que valem a vida do protagonista.",
+   "why": "Tensão sem um único soco.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "BEASTARS",
+   "badge": "3 TEMPORADAS",
+   "premise": "Animais, preconceito e um lobo tímido.",
+   "why": "Fechou a história e ainda cativa.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "FULLMETAL ALCHEMIST",
+   "badge": "64 EPISÓDIOS",
+   "premise": "Dois irmãos, alquimia e uma busca.",
+   "why": "História fechada, sem filler.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "JOJO",
+   "badge": "PARTE POR PARTE",
+   "premise": "Cada parte é uma aventura nova.",
+   "why": "Você escolhe quando parar.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "ONE PIECE",
+   "badge": "MARATONA SEM FIM",
+   "premise": "Uma tripulação atrás do maior tesouro.",
+   "why": "Mais de mil episódios de vício.",
+   "rating": 5,
+   "col": "ORA"
+  }
+ ],
+ "cta_title": [
+  "QUAL VAI SER A",
+  "SUA MARATONA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ VAI VER",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA VIRADA DO ANO",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de vício = opinião do @zaptaku"
+}

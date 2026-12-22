@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m1227/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-27_promessas-de-ano-novo-de-otaku_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "ANO NOVO, OTAKU VELHO",
+ "hook_lines": [
+  [
+   "7 PROMESSAS",
+   "CREAM",
+   120
+  ],
+  [
+   "DE ANO NOVO",
+   "YEL",
+   120
+  ],
+  [
+   "DE TODO",
+   "CREAM",
+   150
+  ],
+  [
+   "OTAKU",
+   "YEL",
+   170
+  ]
+ ],
+ "hook_box": "A ÚLTIMA É IMPOSSÍVEL",
+ "promise_pill": "A ÚLTIMA É IMPOSSÍVEL",
+ "last_pill": "A IMPOSSÍVEL",
+ "rating_label": "NÍVEL DE MENTIRA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "ZERAR A LISTA",
+   "badge": "PROMESSA CLÁSSICA",
+   "premise": "Vou ver tudo que está pendente.",
+   "why": "A lista cresceu mais dez títulos.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "SÓ MAIS UM EP",
+   "badge": "MENTIRA ANTIGA",
+   "premise": "Vou dormir cedo, juro.",
+   "why": "Quando vê, o sol já nasceu.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "PARAR DE COMPRAR MANGÁ",
+   "badge": "BOLSO CHORANDO",
+   "premise": "Este ano a estante descansa.",
+   "why": "Aí chega a edição especial.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "ASSISTIR SEM SPOILER",
+   "badge": "FÉ NA INTERNET",
+   "premise": "Vou fugir de qualquer meme.",
+   "why": "O meme chega antes do episódio.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "VER AQUELE CLÁSSICO",
+   "badge": "DÍVIDA ANTIGA",
+   "premise": "Todo mundo viu, menos eu.",
+   "why": "Está na lista há quatro anos.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "ACOMPANHAR A TEMPORADA",
+   "badge": "PROMESSA AMBICIOSA",
+   "premise": "Vou ver tudo que estreia.",
+   "why": "Dura até o terceiro episódio.",
+   "rating": 5,
+   "col": "ORA"
+  },
+  {
+   "title": "TERMINAR ONE PIECE",
+   "badge": "MISSÃO IMPOSSÍVEL",
+   "premise": "Este ano eu chego no final.",
+   "why": "Nem a tripulação chegou ainda.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL JÁ",
+  "QUEBROU?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O NÚMERO",
+   "CREAM"
+  ],
+  [
+   "MARCA O OTAKU QUE MENTE",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de mentira = opinião do @zaptaku"
+}
