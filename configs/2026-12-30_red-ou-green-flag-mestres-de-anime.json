@@ -1,0 +1,104 @@
+{
+ "kind": "flag",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m3012/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-30_red-ou-green-flag-mestres-de-anime_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "MESTRE DE ANIME",
+ "hook_lines": [
+  [
+   "7 MESTRES",
+   "CREAM",
+   140
+  ],
+  [
+   "DE ANIME",
+   "CREAM",
+   140
+  ],
+  [
+   "RED OU",
+   "YEL",
+   150
+  ],
+  [
+   "GREEN?",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS BRUTO",
+ "promise_pill": "O ÚLTIMO É O MAIS BRUTO",
+ "last_pill": "O MAIS BRUTO",
+ "rating_label": "NÍVEL DE RED FLAG",
+ "items": [
+  {
+   "flag": "GOJO BRINCA ATÉ NA LUTA",
+   "why": "Trata batalha mortal como piada.",
+   "green": "Com ele por perto, ninguém sente medo.",
+   "rating": 3,
+   "col": "YEL"
+  },
+  {
+   "flag": "ALL MIGHT ESCONDE A DOR",
+   "why": "Sorri mesmo quando está no limite.",
+   "green": "Nunca deixa um aluno sem esperança.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "flag": "KORO-SENSEI É ALVO DA TURMA",
+   "why": "A aula inteira tenta acabar com ele.",
+   "green": "Ensina cada aluno do jeito certo.",
+   "rating": 2,
+   "col": "PINK"
+  },
+  {
+   "flag": "ONIZUKA QUEBRA AS REGRAS",
+   "why": "Resolve tudo na bagunça e na gritaria.",
+   "green": "Defende aluno até contra o diretor.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "flag": "RENGOKU GRITA NA REFEIÇÃO",
+   "why": "Come e comenta alto, mesa nenhuma aguenta.",
+   "green": "Protege quem está perto sem hesitar.",
+   "rating": 2,
+   "col": "GREEN"
+  },
+  {
+   "flag": "WHIS SÓ ENSINA COM COMIDA",
+   "why": "Cobra sobremesa antes de treinar.",
+   "green": "Tem paciência com aluno teimoso.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "flag": "GARP TREINA NA PANCADA",
+   "why": "O método de ensino é soco na cabeça.",
+   "green": "Deixa o aluno forte de verdade.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUEM É O SEU",
+  "MESTRE FAVORITO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O NÚMERO",
+   "CREAM"
+  ],
+  [
+   "MARCA O SEU SENSEI",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de red flag = opinião do @zaptaku"
+}

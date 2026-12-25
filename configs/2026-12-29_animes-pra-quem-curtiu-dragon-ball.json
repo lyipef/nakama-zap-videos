@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m2912/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-29_animes-pra-quem-curtiu-dragon-ball_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "SENTIU FALTA DO GOKU?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "DRAGON BALL",
+   "YEL",
+   120
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS FORTE",
+ "promise_pill": "O ÚLTIMO É O MAIS FORTE",
+ "last_pill": "O MAIS FORTE",
+ "rating_label": "NÍVEL DE PODER",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "YU YU HAKUSHO",
+   "badge": "LUTA CLÁSSICA",
+   "premise": "Um delinquente vira detetive do mundo espiritual.",
+   "why": "Torneios e rivais que mostram de onde veio a fórmula.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "CAVALEIROS DO ZODÍACO",
+   "badge": "NOSTALGIA",
+   "premise": "Guerreiros que lutam com a força do cosmo.",
+   "why": "Armaduras, golpes gritados e muita nostalgia de TV.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "BLEACH",
+   "badge": "ESPADAS E ALMAS",
+   "premise": "Um adolescente ganha poderes de ceifador.",
+   "why": "Visual estiloso e batalhas que não acabam mais.",
+   "rating": 4,
+   "col": "PINK"
+  },
+  {
+   "title": "HUNTER X HUNTER",
+   "badge": "ESTRATÉGIA",
+   "premise": "Um garoto sai atrás do pai e entra num mundo perigoso.",
+   "why": "Luta com cérebro: cada poder tem regra própria.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "JUJUTSU KAISEN",
+   "badge": "AÇÃO MODERNA",
+   "premise": "Estudantes enfrentam maldições com técnicas próprias.",
+   "why": "Animação absurda e lutas que parecem cinema.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "FIRE FORCE",
+   "badge": "FOGO E CAOS",
+   "premise": "Uma tropa de bombeiros enfrenta monstros em chamas.",
+   "why": "Golpes criativos e um protagonista que sorri no perigo.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "ONE PUNCH MAN",
+   "badge": "PODER ABSURDO",
+   "premise": "Um herói que vence qualquer inimigo com um soco.",
+   "why": "Parodia o gênero inteiro e ainda tem luta de respeito.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL É O SEU",
+  "SAIYAJIN FAVORITO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO OTAKU",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de poder = opinião do @zaptaku"
+}

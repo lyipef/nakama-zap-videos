@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m3112/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2026-12-31_animes-de-magia-pra-comecar_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "QUER MAGIA EM 2027?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE MAGIA",
+   "YEL",
+   150
+  ],
+  [
+   "PRA",
+   "CREAM",
+   150
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO TE ENGANA",
+ "promise_pill": "O ÚLTIMO TE ENGANA",
+ "last_pill": "O QUE ENGANA",
+ "rating_label": "NÍVEL DE MAGIA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "LITTLE WITCH ACADEMIA",
+   "badge": "FOFURA",
+   "premise": "Uma garota sem dom entra numa escola de bruxas.",
+   "why": "Leve, colorido e perfeito pra começar sem pressão.",
+   "rating": 2,
+   "col": "BLUE"
+  },
+  {
+   "title": "MASHLE",
+   "badge": "COMÉDIA",
+   "premise": "Num mundo de magia, ele só tem músculos.",
+   "why": "Piada pronta com luta boa e zero seriedade.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "MAGI",
+   "badge": "AVENTURA",
+   "premise": "Um menino com flauta mágica explora masmorras.",
+   "why": "Mitologia rica e um mundo bem maior do que parece.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "FAIRY TAIL",
+   "badge": "GUILDA",
+   "premise": "Magos de uma guilda vivem missões e confusão.",
+   "why": "Amizade, explosão e clima de turma unida.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "BLACK CLOVER",
+   "badge": "SUPERAÇÃO",
+   "premise": "Um garoto sem magia sonha em ser rei mago.",
+   "why": "Esforço, grito e uma dose boa de motivação.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "THE ANCIENT MAGUS' BRIDE",
+   "badge": "POÉTICO",
+   "premise": "Uma jovem entra no mundo de criaturas mágicas.",
+   "why": "Visual lindo e ritmo calmo pra quem curte clima.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "MADOKA MAGICA",
+   "badge": "SOMBRIO",
+   "premise": "Meninas fazem um pacto para virar garotas mágicas.",
+   "why": "Começa fofo, mas o clima muda: veja sem ler nada antes.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL É A SUA",
+  "MAGIA FAVORITA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO OTAKU",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de magia = opinião do @zaptaku"
+}
