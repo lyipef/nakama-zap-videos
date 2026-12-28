@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m101/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2027-01-01_animes-pra-quem-curtiu-tokyo-ghoul_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "CURTIU TOKYO GHOUL?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "TOKYO GHOUL",
+   "YEL",
+   120
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS SOMBRIO",
+ "promise_pill": "O ÚLTIMO É O MAIS SOMBRIO",
+ "last_pill": "O MAIS SOMBRIO",
+ "rating_label": "NÍVEL DE SOMBRIO",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "PARASYTE",
+   "badge": "TERROR COM CORAÇÃO",
+   "premise": "Um garoto divide a mão com um parasita alienígena.",
+   "why": "O monstro vira parceiro e a amizade é estranha demais.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "CLAYMORE",
+   "badge": "CAÇADORAS",
+   "premise": "Guerreiras meio monstro caçam monstros.",
+   "why": "Heroínas que carregam justamente o que combatem.",
+   "rating": 3,
+   "col": "ORA"
+  },
+  {
+   "title": "ANOTHER",
+   "badge": "TERROR ESCOLAR",
+   "premise": "Uma turma amaldiçoada e mortes sem explicação.",
+   "why": "Mistério que prende até você descobrir a regra.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "HELLSING ULTIMATE",
+   "badge": "VAMPIRO ESTILOSO",
+   "premise": "Um vampiro poderoso luta do lado dos humanos.",
+   "why": "Violência estilosa e vilões que roubam a cena.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "DOROHEDORO",
+   "badge": "MUNDO BIZARRO",
+   "premise": "Um homem com cabeça de lagarto busca quem ele era.",
+   "why": "Cenário sujo e original, diferente de tudo.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "HELL'S PARADISE",
+   "badge": "ILHA PERIGOSA",
+   "premise": "Condenados buscam um elixir numa ilha misteriosa.",
+   "why": "Luta com estilo e uma ilha que ninguém entende.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "MONSTER",
+   "badge": "PSICOLÓGICO",
+   "premise": "Um médico caça o paciente que virou assassino.",
+   "why": "O vilão mais perturbador, sem precisar de sangue.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL É O MAIS",
+  "SOMBRIO PRA VOCÊ?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO OTAKU",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de sombrio = opinião do @zaptaku"
+}
