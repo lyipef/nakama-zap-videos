@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m201/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2027-01-04_animes-pra-quem-curtiu-hunter-x-hunter_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "CURTIU HUNTER X HUNTER?",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "PRA QUEM",
+   "YEL",
+   150
+  ],
+  [
+   "CURTIU",
+   "CREAM",
+   150
+  ],
+  [
+   "HUNTER X HUNTER",
+   "YEL",
+   100
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS ESPERTO",
+ "promise_pill": "O ÚLTIMO É O MAIS ESPERTO",
+ "last_pill": "O MAIS ESPERTO",
+ "rating_label": "NÍVEL DE ESTRATÉGIA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "YU YU HAKUSHO",
+   "badge": "TORNEIO CLÁSSICO",
+   "premise": "Um garoto volta da morte e vira detetive espiritual.",
+   "why": "Mesmo criador de HxH, com torneio e poderes cheios de regra.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "DR. STONE",
+   "badge": "CIÊNCIA É PODER",
+   "premise": "O mundo vira pedra e a ciência recomeça tudo.",
+   "why": "Cada invenção é uma luta de estratégia contra o impossível.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "MADE IN ABYSS",
+   "badge": "ABISMO PERIGOSO",
+   "premise": "Crianças descem num buraco gigante cheio de perigos.",
+   "why": "Aventura linda com regras que cobram caro de quem desce.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "KAIJI",
+   "badge": "APOSTA TENSA",
+   "premise": "Um homem endividado entra em jogos de apostas cruéis.",
+   "why": "Tensão psicológica que faz cada jogada pesar.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "CODE GEASS",
+   "badge": "GUERRA DE GÊNIOS",
+   "premise": "Um príncipe exilado usa um poder pra enfrentar um império.",
+   "why": "Estratégia, blefe e viradas que ninguém previu.",
+   "rating": 5,
+   "col": "RED"
+  },
+  {
+   "title": "MUSHOKU TENSEI",
+   "badge": "RECOMEÇO",
+   "premise": "Um homem renasce num mundo mágico e treina do zero.",
+   "why": "Evolução passo a passo, no estilo de quem treina de verdade.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "FULLMETAL ALCHEMIST: BROTHERHOOD",
+   "badge": "TROCA EQUIVALENTE",
+   "premise": "Dois irmãos buscam recuperar o que perderam.",
+   "why": "Sistema de poder com regra firme e vilões inesquecíveis.",
+   "rating": 5,
+   "col": "YEL"
+  }
+ ],
+ "cta_title": [
+  "QUAL É O MAIS",
+  "ESPERTO PRA VOCÊ?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "MARCA O AMIGO OTAKU",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de estratégia = opinião do @zaptaku"
+}

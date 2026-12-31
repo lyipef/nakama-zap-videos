@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m203/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2027-01-06_animes-de-escola-pra-comecar_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "VOLTA ÀS AULAS",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE ESCOLA",
+   "YEL",
+   150
+  ],
+  [
+   "PRA",
+   "CREAM",
+   150
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS VICIANTE",
+ "promise_pill": "O ÚLTIMO É O MAIS VICIANTE",
+ "last_pill": "O MAIS VICIANTE",
+ "rating_label": "NÍVEL DE VICIANTE",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "GTO",
+   "badge": "PROFESSOR RUDE",
+   "premise": "Um ex-motoqueiro vira professor de uma turma problema.",
+   "why": "Comédia e coração, com aula de vida de verdade.",
+   "rating": 3,
+   "col": "BLUE"
+  },
+  {
+   "title": "ASSASSINATION CLASSROOM",
+   "badge": "TURMA ASSASSINA",
+   "premise": "Uma turma tenta eliminar o professor que ameaça a Terra.",
+   "why": "Mistura zoeira, ação e um professor inesquecível.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "TORADORA!",
+   "badge": "ROMANCE ESCOLAR",
+   "premise": "Dois colegas ajudam um ao outro a conquistar seus crushes.",
+   "why": "Romance que cresce devagar e bate forte.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "CLASSROOM OF THE ELITE",
+   "badge": "JOGO DE MENTES",
+   "premise": "Uma escola onde nota vale tudo e a competição é pesada.",
+   "why": "Estratégia fria e protagonista que esconde o jogo.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "KOMI NÃO CONSEGUE SE COMUNICAR",
+   "badge": "TURMA FOFA",
+   "premise": "Uma garota quer fazer cem amigos mesmo sem conseguir falar.",
+   "why": "Comédia gentil, ótima pra quem quer relaxar.",
+   "rating": 3,
+   "col": "GREEN"
+  },
+  {
+   "title": "HAIKYU!!",
+   "badge": "VÔLEI NA ESCOLA",
+   "premise": "Um garoto baixinho sonha alto no vôlei do colégio.",
+   "why": "Time, rivalidade e episódios que dão vontade de aplaudir.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "title": "KAGUYA-SAMA: LOVE IS WAR",
+   "badge": "GUERRA DE CRUSH",
+   "premise": "Dois gênios querem que o outro se declare primeiro.",
+   "why": "Comédia afiada e tensão romântica de maratonar.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL ESCOLA VOCÊ",
+  "MATRICULARIA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de viciante = opinião do @zaptaku"
+}
