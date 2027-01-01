@@ -1,0 +1,104 @@
+{
+ "kind": "flag",
+ "bg": "dots",
+ "wav": "/home/claude/reel/music/m703/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2027-01-09_red-ou-green-flag-viloes-de-anime_zaptaku.mp4",
+ "style": "forja",
+ "hook_pill": "VILÃO DE ANIME",
+ "hook_lines": [
+  [
+   "7 VILÕES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE ANIME",
+   "CREAM",
+   140
+  ],
+  [
+   "RED OU",
+   "YEL",
+   150
+  ],
+  [
+   "GREEN?",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS PERIGOSO",
+ "promise_pill": "O ÚLTIMO É O MAIS PERIGOSO",
+ "last_pill": "O MAIS PERIGOSO",
+ "rating_label": "NÍVEL DE RED FLAG",
+ "items": [
+  {
+   "flag": "LIGHT YAGAMI ANOTA TUDO",
+   "why": "Tem caderno pra qualquer decisão.",
+   "green": "Planeja melhor que qualquer um.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "flag": "FRIEZA É EDUCADO",
+   "why": "Ofende você com toda a etiqueta.",
+   "green": "Nunca esconde o que quer.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "flag": "JOHAN É CALMO DEMAIS",
+   "why": "Sorri enquanto tudo desmorona.",
+   "green": "Tem paciência de sobra.",
+   "rating": 5,
+   "col": "GREEN"
+  },
+  {
+   "flag": "AIZEN JÁ PLANEJOU TUDO",
+   "why": "Nada acontece sem ele saber.",
+   "green": "Sempre dois passos à frente.",
+   "rating": 4,
+   "col": "ORA"
+  },
+  {
+   "flag": "DIO FAZ ENTRADA DRAMÁTICA",
+   "why": "Precisa de palco em toda cena.",
+   "green": "Tem carisma de sobra.",
+   "rating": 3,
+   "col": "YEL"
+  },
+  {
+   "flag": "MADARA ACHA QUE SABE TUDO",
+   "why": "Fala como se o mundo fosse dele.",
+   "green": "Vai até o fim do plano.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "flag": "MERUEM É OBSESSIVO",
+   "why": "Não descansa até aprender tudo.",
+   "green": "Evolui sem parar.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL VILÃO",
+  "VOCÊ TEM MEDO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA O NÚMERO",
+   "CREAM"
+  ],
+  [
+   "MARCA UM AMIGO CORAJOSO",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de red flag = opinião do @zaptaku"
+}

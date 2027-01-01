@@ -1,0 +1,103 @@
+{
+ "kind": "ab",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m702/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/2027-01-08_a-ou-b-anime-novo-ou-classico_zaptaku.mp4",
+ "style": "hud",
+ "hook_pill": "DEBATE OTAKU",
+ "hook_lines": [
+  [
+   "ANIME",
+   "CREAM",
+   150
+  ],
+  [
+   "NOVO",
+   "YEL",
+   170
+  ],
+  [
+   "OU",
+   "CREAM",
+   140
+  ],
+  [
+   "CLÁSSICO?",
+   "YEL",
+   130
+  ]
+ ],
+ "hook_box": "O ÚLTIMO VAI DAR BRIGA",
+ "promise_pill": "O ÚLTIMO VAI DAR BRIGA",
+ "last_pill": "O QUE DÁ BRIGA",
+ "items": [
+  {
+   "a": "ANIMAÇÃO MODERNA",
+   "b": "TRAÇO ANTIGO",
+   "vote": "A",
+   "why": "Luta fluida hoje é outro nível.",
+   "col": "BLUE"
+  },
+  {
+   "a": "EPISÓDIOS CURTOS",
+   "b": "EPISÓDIOS LONGOS",
+   "vote": "A",
+   "why": "Tem menos enrolação e mais ritmo.",
+   "col": "ORA"
+  },
+  {
+   "a": "ABERTURA ATUAL",
+   "b": "ABERTURA NOSTÁLGICA",
+   "vote": "B",
+   "why": "A música antiga gruda pra sempre.",
+   "col": "PINK"
+  },
+  {
+   "a": "FINAL FECHADO",
+   "b": "HISTÓRIA SEM FIM",
+   "vote": "A",
+   "why": "Terminar bem vale mais que esticar.",
+   "col": "GREEN"
+  },
+  {
+   "a": "TEMPORADA SEMANAL",
+   "b": "MARATONA NA HORA",
+   "vote": "B",
+   "why": "Esperar o episódio também é a graça.",
+   "col": "RED"
+  },
+  {
+   "a": "HERÓI DE HOJE",
+   "b": "HERÓI DE ANTIGAMENTE",
+   "vote": "B",
+   "why": "Os clássicos criaram os moldes.",
+   "col": "YEL"
+  },
+  {
+   "a": "ASSISTIR DE NOVO",
+   "b": "DESCOBRIR ALGO NOVO",
+   "vote": "A",
+   "why": "Anime novo sempre surpreende.",
+   "col": "BLUE"
+  }
+ ],
+ "cta_title": [
+  "E VOCÊ:",
+  "NOVO OU CLÁSSICO?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA SEUS 7 VOTOS",
+   "CREAM"
+  ],
+  [
+   "MARCA QUEM VÊ DIFERENTE",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Votos = opinião do @zaptaku"
+}
