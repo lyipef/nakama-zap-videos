@@ -1,0 +1,112 @@
+{
+ "kind": "list",
+ "bg": "stripes",
+ "wav": "/home/claude/reel/music/m711/lofi_nakama.wav",
+ "out": "/home/claude/nakama-zap-videos/videos/piloto-mascote_base.mp4",
+ "style": "hud",
+ "hook_pill": "AVENTURA PURA",
+ "hook_lines": [
+  [
+   "7 ANIMES",
+   "CREAM",
+   150
+  ],
+  [
+   "DE AVENTURA",
+   "YEL",
+   120
+  ],
+  [
+   "PRA",
+   "CREAM",
+   150
+  ],
+  [
+   "COMEÇAR",
+   "YEL",
+   150
+  ]
+ ],
+ "hook_box": "O ÚLTIMO É O MAIS ÉPICO",
+ "promise_pill": "O ÚLTIMO É O MAIS ÉPICO",
+ "last_pill": "O MAIS ÉPICO",
+ "rating_label": "NÍVEL DE AVENTURA",
+ "rating_color": "YEL",
+ "items": [
+  {
+   "title": "ONE PIECE",
+   "badge": "TRIPULAÇÃO",
+   "premise": "Um garoto de borracha quer ser rei dos piratas.",
+   "why": "Aventura enorme e amizade que vira família.",
+   "rating": 4,
+   "col": "BLUE"
+  },
+  {
+   "title": "HUNTER X HUNTER",
+   "badge": "CAÇADORES",
+   "premise": "Um garoto parte atrás do pai numa prova perigosa.",
+   "why": "Mundo cheio de regras criativas e vilões marcantes.",
+   "rating": 5,
+   "col": "ORA"
+  },
+  {
+   "title": "DR. STONE",
+   "badge": "CIÊNCIA",
+   "premise": "Humanidade petrificada recomeça do zero com ciência.",
+   "why": "Aprender junto com o herói é viciante.",
+   "rating": 4,
+   "col": "GREEN"
+  },
+  {
+   "title": "FAIRY TAIL",
+   "badge": "GUILDA",
+   "premise": "Magos de uma guilda aceitam missões cheias de caos.",
+   "why": "Amizade e luta num clima leve pra relaxar.",
+   "rating": 3,
+   "col": "PINK"
+  },
+  {
+   "title": "MAGI",
+   "badge": "MAGIA E LENDAS",
+   "premise": "Três amigos exploram masmorras cheias de tesouros.",
+   "why": "Inspirado em lendas antigas, com mundo rico.",
+   "rating": 4,
+   "col": "YEL"
+  },
+  {
+   "title": "MADE IN ABYSS",
+   "badge": "ABISMO",
+   "premise": "Uma menina desce num abismo misterioso atrás da mãe.",
+   "why": "Lindo, misterioso e bem mais pesado do que parece.",
+   "rating": 4,
+   "col": "RED"
+  },
+  {
+   "title": "VINLAND SAGA",
+   "badge": "VIKINGS",
+   "premise": "Um jovem guerreiro busca seu caminho entre batalhas.",
+   "why": "Aventura madura que vira jornada de verdade.",
+   "rating": 5,
+   "col": "RED"
+  }
+ ],
+ "cta_title": [
+  "QUAL AVENTURA",
+  "VOCÊ COMEÇA?"
+ ],
+ "cta_boxes": [
+  [
+   "COMENTA QUAL VOCÊ JÁ VIU",
+   "CREAM"
+  ],
+  [
+   "SALVA PRA MONTAR SUA LISTA",
+   "ORA"
+  ],
+  [
+   "SEGUE PRA PARTE 2",
+   "YEL"
+  ]
+ ],
+ "cta_note": "Nível de aventura = opinião do @zaptaku"
+}
