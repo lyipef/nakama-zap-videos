@@ -28,6 +28,7 @@ for d in durs: starts.append(a); a += d
 TOTAL = a; N = int(round(TOTAL * FPS))
 LINES = cfg.get("mascot_lines") or ["Bora começar!", "Esse é a base!", "Clássico, ó!", "Esse vicia!", "Boa escolha!", "Quase lá...", "Esse é pesado!", "O MELHOR! ZAP!"]
 CTA_LINE = cfg.get("mascot_cta") or "Comenta aí!"
+NOBUBBLE = False; OS = 1.0
 ENV = None   # envelope de voz por quadro (0..1)
 
 def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
@@ -141,9 +142,7 @@ def draw_frame(T):
     # ===== bracos =====
     def hand(x, y, wave=0.0, point=False, fist=False):
         circ(x, y, 30, SKIN, INK, 5)
-        if point:
-            d.line((X(x + 4), Y(y - 10), X(x + 10), Y(y - 66)), fill=INK, width=P_(22)); d.line((X(x + 4), Y(y - 10), X(x + 10), Y(y - 64)), fill=SKIN, width=P_(14))
-        elif not fist:
+        if not fist:
             for k in (-1, 0, 1):
                 ang = k * 0.32 + wave * 0.25
                 x2 = x + math.sin(ang) * 52; y2 = y - math.cos(ang) * 52
@@ -258,7 +257,8 @@ def draw_frame(T):
         pulse = 1 + 0.25 * e
         d.ellipse((x0 - P_(8 * pulse), Y(216 - 8 * pulse), x0 + P_(8 * pulse), Y(216 + 8 * pulse)), fill=YEL)
 
-    img = img.resize((SW, SH), Image.LANCZOS)
+    img = img.resize((int(SW * OS), int(SH * OS)), Image.LANCZOS)
+    if NOBUBBLE: return img
     d2 = ImageDraw.Draw(img)
 
     # ===== balao de fala / onomatopeia =====
